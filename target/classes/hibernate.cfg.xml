@@ -10,7 +10,7 @@
         </property>
 
         <property name="hibernate.connection.username">root</property>
-        <property name="hibernate.connection.password">bhanu@G9</property>
+        <property name="hibernate.connection.password">TejaSwi@1234</property>
 
         <property name="hibernate.dialect">
             org.hibernate.dialect.MySQLDialect
